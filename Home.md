@@ -1,4 +1,4 @@
 Welcome to the xcraftmod wiki!
 ***
-![Logo](https://github-render.s3.amazonaws.com/prod/d86063abbefe6ca0b5ca6b444d4e8fbe-render.png?AWSAccessKeyId=AKIAJILR36AMCOMBK3MQ&Signature=kupPy%2BSzduu6UmzzIe/D06r2Beg%3D&Expires=1520665121)
+This is just a small project that I have decided to work on an if you feel like you would like to help me out then please go ahead and mare all your progress. Have a swell time programming 
 ***
